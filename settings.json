@@ -1,0 +1,72 @@
+{
+  "selectedAuthType": "oauth-personal",
+  "hasSeenIdeIntegrationNudge": true,
+  "ideMode": true,
+  "mcpServers": {
+    "github": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-github"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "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"
+      }
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest",
+        "--extension"
+      ]
+    },
+    "mcp-installer": {
+      "command": "npx",
+      "args": [
+        "@anaisbetts/mcp-installer"
+      ]
+    },
+    "mcp-enhance-prompt": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "enhance-prompt-server"
+      ]
+    },
+    "phone-mcp": {
+      "command": "uvx",
+      "args": [
+        "phone-mcp"
+      ]
+    },
+    "Office-PowerPoint-MCP-Server": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@smithery/cli@latest",
+        "run",
+        "@GongRzhe/Office-PowerPoint-MCP-Server",
+        "--key",
+        "2c6ed015-9e82-4d7d-9177-923dc6739d0c"
+      ]
+    },
+    "Office-Word-MCP-Server": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@smithery/cli@latest",
+        "run",
+        "@GongRzhe/Office-Word-MCP-Server",
+        "--key",
+        "2c6ed015-9e82-4d7d-9177-923dc6739d0c"
+      ]
+    }
+  },
+  "folderTrustFeature": true,
+  "folderTrust": true,
+  "showLineNumbers": true
+}
