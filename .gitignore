@@ -1,0 +1,12 @@
+
+# Credentials
+oauth_creds.json
+settings.json
+google_accounts.json
+.env
+
+# Temporary files
+tmp/
+
+# MCP server env
+mcp/mcp-server-microsoft365-filesearch/.env
